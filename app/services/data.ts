@@ -30,12 +30,12 @@ export const services: Service[] = [
     "photoIndex": 0,
     "articleSlugs": [
       "landscape-scope",
-      "paving-checklist"
+      "earthwork-quantity"
     ]
   },
   {
     "slug": "drainage",
-    "title": "RC水溝與排水工程施工",
+    "title": "RC水溝與基地排水工程",
     "intro": "提供建案、工廠及既有基地排水改善的現況評估與施工合作，包含RC水溝、陰井、明溝及既有排水設施銜接。",
     "works": [
       "RC排水溝與明溝",
@@ -68,11 +68,11 @@ export const services: Service[] = [
   },
   {
     "slug": "soil-water-conservation",
-    "title": "水土保持工程與滯洪排水設施施工",
-    "intro": "配合核定水保計畫及施工圖說，評估滯洪、排水、土方與相關土木設施的施工合作，服務北北桃竹等北部地區。",
+    "title": "水土保持工程",
+    "intro": "配合核定水土保持計畫及施工圖說，確認工程範圍、施工工序與查驗要求，提供北部地區水保工程施工合作。",
     "works": [
-      "滯洪及排水相關設施",
-      "水保排水溝、集水設施",
+      "核定水保計畫內的土木設施施工",
+      "施工期間排水及防災設施配合",
       "土方開挖、回填及周邊復原",
       "施工紀錄與查驗配合"
     ],
@@ -95,8 +95,7 @@ export const services: Service[] = [
     "caseSlug": "site-drainage",
     "photoIndex": 1,
     "articleSlugs": [
-      "soil-water-cost",
-      "rc-frp-detention"
+      "soil-water-cost"
     ],
     "photoNote": "相關土木施工經驗參考，非本案水保核定或完工證明。"
   },
@@ -167,4 +166,25 @@ export const services: Service[] = [
     ],
     "photoNote": "既有排水土木施工照片，並非跨渠重車橋版完工案例。"
   }
+];
+
+export const detentionBasinService = {
+  title: "RC滯洪池工程",
+  intro: "依設計圖說施作RC滯洪池的開挖、鋼筋、模板、混凝土及進出流設施，並確認後續檢查與清淤空間。",
+  href: "/detention-basin",
+};
+
+// 首頁、文章服務連結及網站地圖共用同一份服務清單。
+export const serviceLinks = [
+  detentionBasinService,
+  ...services.map(({ slug, title, intro }) => ({
+    title,
+    intro,
+    href: `/services/${slug}`,
+  })),
+  {
+    title: "防潮石膏磚隔間工程",
+    intro: "住宅、商辦、廠辦及室內隔間施工，重視放樣、接縫與收邊。",
+    href: "/gypsum",
+  },
 ];

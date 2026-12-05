@@ -43,8 +43,8 @@ export const projects: Project[] = [
       ],
       related: [
         { href: "/services/landscape", label: "景觀小土木工程施工" },
-        { href: "/services/drainage", label: "RC水溝與排水工程施工" },
-        { href: "/detention-basin", label: "土木工程、滯洪池與排水施工服務" },
+        { href: "/services/drainage", label: "RC水溝與基地排水工程" },
+        { href: "/detention-basin", label: "RC滯洪池工程" },
         { href: "/cases/site-drainage", label: "其他基地排水與土木施工案例" },
       ],
     },
@@ -102,11 +102,11 @@ export const projects: Project[] = [
         "related": [
             {
                 "href": "/detention-basin",
-                "label": "RC滯洪池與基地排水工程服務"
+                "label": "RC滯洪池工程"
             },
             {
                 "href": "/services/drainage",
-                "label": "RC水溝與排水工程"
+                "label": "RC水溝與基地排水工程"
             },
             {
                 "href": "/guides/rc-frp-detention",

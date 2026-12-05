@@ -5,50 +5,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ProjectCards from "./cases/ProjectCards";
 import { projects } from "./cases/projects";
+import { serviceLinks } from "./services/data";
 
 export const metadata: Metadata = pageMetadata(
   "常石工程科技｜景觀小土木、滯洪池、排水及防潮石膏磚施工",
   "常石工程科技結合土木技師背景與現場施工經驗，提供景觀小土木、RC滯洪池、水溝排水、水保、基地整地、特殊修繕與防潮石膏磚，服務臺北、新北、桃園、新竹及基隆。",
   "/",
 );
-
-const services = [
-  {
-    "title": "RC滯洪池與基地排水工程",
-    "text": "池體結構、雨水滯留、排水管線及相關土木設施。",
-    "href": "/detention-basin"
-  },
-  {
-    "title": "景觀小土木工程施工",
-    "text": "配合營造廠、建設公司及設計團隊，施作建案景觀中的花台、戶外鋪面、基地整地、基礎及排水等土木工項。",
-    "href": "/services/landscape"
-  },
-  {
-    "title": "RC水溝與排水工程施工",
-    "text": "提供建案、工廠及既有基地排水改善的現況評估與施工合作，包含RC水溝、陰井、明溝及既有排水設施銜接。",
-    "href": "/services/drainage"
-  },
-  {
-    "title": "水土保持工程與滯洪排水設施施工",
-    "text": "配合核定水保計畫及施工圖說，評估滯洪、排水、土方與相關土木設施的施工合作，服務北北桃竹等北部地區。",
-    "href": "/services/soil-water-conservation"
-  },
-  {
-    "title": "基地整地與土方工程施工",
-    "text": "評估建案、廠辦及景觀工程配合的開挖、整地、回填、土方調運與地坪復原需求，依圖說與現場條件安排施工。",
-    "href": "/services/earthwork"
-  },
-  {
-    "title": "特殊土木工程與工廠修繕評估",
-    "text": "針對工廠、廠辦與既有基地的排水、地坪、局部結構及重車通行等特殊需求，先確認現場條件與設計責任，再評估工程合作。",
-    "href": "/services/special-civil"
-  },
-  {
-    "title": "防潮石膏磚隔間工程",
-    "text": "住宅、商辦、廠辦及室內隔間施工，重視放樣、接縫與收邊。",
-    "href": "/gypsum"
-  }
-];
 
 const process = [
   ["01", "現場會勘", "確認基地狀況、排水方向、施工限制與業主需求。"],
@@ -125,16 +88,16 @@ export default function Home() {
               </h2>
             </div>
             <div className="grid gap-5 md:grid-cols-3">
-              {services.map((item) => (
+              {serviceLinks.map((item) => (
                 <Link
-                  key={item.title}
+                  key={item.href}
                   href={item.href}
                   className="rounded-md border border-[#d9e2f1] bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-blue-200 hover:shadow-md"
                 >
                   <h3 className="mb-3 text-xl font-bold text-slate-950">
                     {item.title}
                   </h3>
-                  <p className="leading-7 text-slate-600">{item.text}</p>
+                  <p className="leading-7 text-slate-600">{item.intro}</p>
                   <span className="mt-5 inline-block font-semibold text-[#003b98]">
                     查看服務
                   </span>
