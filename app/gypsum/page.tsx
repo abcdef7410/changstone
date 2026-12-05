@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import ContactPanel from "../components/ContactPanel";
 import { pageMetadata } from "../lib/site";
 import type { Metadata } from "next";
@@ -113,6 +114,7 @@ export default function GypsumPage() {
           </div>
         </section>
 
+        <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="text-3xl font-bold">防潮石膏磚隔間詢價常見問題</h2><div className="mt-5 space-y-4"><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">石膏磚隔間如何報價？</h3><p className="mt-2 leading-7 text-slate-700">需確認牆面面積、厚度、搬運、門洞、管線開孔與批土收邊等範圍，依圖說及現場條件估價。</p></div><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">防潮石膏磚適合所有濕區嗎？</h3><p className="mt-2 leading-7 text-slate-700">防潮不等於防水，直接淋水或其他特殊環境須依材料規格及完整防水設計確認。</p></div></div><div className="mt-6 flex flex-col gap-3"><Link href="/guides/gypsum-partition-compare" className="font-semibold text-[#003b98] underline underline-offset-4">防潮石膏磚與輕鋼架隔間比較</Link><Link href="/cases/keelung-gypsum" className="font-semibold text-[#003b98] underline underline-offset-4">基隆石膏磚施工案例</Link></div></section>
         <ContactPanel title="需要防潮石膏磚隔間估價或材料資料？" />
       </main>
 

@@ -9,6 +9,7 @@ const navigation = [
   { href: "/cases", label: "工程案例" },
   { href: "/detention-basin", label: "土木工程" },
   { href: "/gypsum", label: "防潮石膏磚" },
+  { href: "/guides", label: "工程知識" },
   { href: "/#contact", label: "聯絡諮詢" },
 ];
 

@@ -22,7 +22,14 @@ function getProject(slug: string) {
 
 export async function generateMetadata({ params }: CasePageProps): Promise<Metadata> {
   const project = getProject((await params).slug);
-  return pageMetadata(`${project.title} | 常石工程科技`, project.summary, `/cases/${project.slug}`);
+  const metadata = pageMetadata(project.seo?.title ?? `${project.title} | 常石工程科技`, project.seo?.description ?? project.summary, `/cases/${project.slug}`);
+  const cover = project.seo && project.photos?.[0];
+  if (!cover) return metadata;
+  return {
+    ...metadata,
+    openGraph: { ...metadata.openGraph, images: [{ url: cover.src, alt: cover.alt }] },
+    twitter: { ...metadata.twitter, card: "summary_large_image", images: [cover.src] },
+  };
 }
 
 export default async function CasePage({ params }: CasePageProps) {
@@ -56,6 +63,25 @@ export default async function CasePage({ params }: CasePageProps) {
                 {photo.caption && <figcaption className="px-4 py-3 text-sm font-medium text-slate-700">{photo.caption}</figcaption>}
               </figure>
             ))}
+          </section>
+        )}
+
+        {project.seo && (
+          <section aria-label="工程案例說明" className="mt-9 space-y-6">
+            {project.seo.sections.map((section) => (
+              <div key={section.heading} className="rounded-md border border-[#d9e2f1] bg-white p-5 md:p-6">
+                <h2 className="mb-3 text-xl font-bold text-[#003b98] md:text-2xl">{section.heading}</h2>
+                <p className="leading-8 text-slate-700">{section.text}</p>
+              </div>
+            ))}
+            <div className="rounded-md border border-[#d9e2f1] bg-white p-5">
+              <h2 className="mb-3 text-lg font-bold text-slate-950">相關工程服務與案例</h2>
+              <div className="flex flex-col gap-3">
+                {project.seo.related.map((link) => (
+                  <Link key={link.href} href={link.href} className="font-semibold text-[#003b98] underline underline-offset-4">{link.label}</Link>
+                ))}
+              </div>
+            </div>
           </section>
         )}
 

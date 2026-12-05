@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import ContactPanel from "../components/ContactPanel";
 import { pageMetadata } from "../lib/site";
 import type { Metadata } from "next";
@@ -6,7 +7,7 @@ import ProjectCards from "../cases/ProjectCards";
 import { projects } from "../cases/projects";
 
 export const metadata: Metadata = pageMetadata(
-  "土木工程與排水改善 | 常石工程科技",
+  "RC滯洪池施工與基地排水工程｜常石工程科技",
   "常石工程科技提供基地排水、滯洪池、整地與修繕工程服務，從現勘、施工規劃到完工紀錄，服務北部地區。",
   "/detention-basin",
 );
@@ -128,6 +129,7 @@ export default function DetentionBasinPage() {
           </div>
         </section>
 
+        <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="text-3xl font-bold">滯洪池工程詢價常見問題</h2><div className="mt-5 space-y-4"><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">滯洪池工程如何估價？</h3><p className="mt-2 leading-7 text-slate-700">核對有效容量、結構圖、鋼筋模板混凝土、土方、地下水及進出流設施，再依施工條件估價。</p></div><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">RC與FRP可以直接互換嗎？</h3><p className="mt-2 leading-7 text-slate-700">應依核定圖說、有效容量、載重、抗浮、維護及設計條件評估，不可僅比較設備價格。</p></div></div><div className="mt-6 flex flex-col gap-3"><Link href="/guides/rc-frp-detention" className="font-semibold text-[#003b98] underline underline-offset-4">RC與FRP設施成本及選型比較</Link><Link href="/services/drainage" className="font-semibold text-[#003b98] underline underline-offset-4">RC水溝與排水施工</Link><Link href="/services/soil-water-conservation" className="font-semibold text-[#003b98] underline underline-offset-4">水土保持工程</Link></div></section>
         <ContactPanel title="需要評估土木工程或基地排水改善？" />
       </main>
 

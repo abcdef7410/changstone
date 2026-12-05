@@ -7,27 +7,47 @@ import ProjectCards from "./cases/ProjectCards";
 import { projects } from "./cases/projects";
 
 export const metadata: Metadata = pageMetadata(
-  "常石工程科技 | 土木工程與防潮石膏磚",
-  "常石工程科技結合土木技師背景與現場施工經驗，提供土木工程、排水改善、基地整地與防潮石膏磚隔間，服務北部地區。",
+  "常石工程科技｜景觀小土木、滯洪池、排水及防潮石膏磚施工",
+  "常石工程科技結合土木技師背景與現場施工經驗，提供景觀小土木、RC滯洪池、水溝排水、水保、基地整地、特殊修繕與防潮石膏磚，服務臺北、新北、桃園、新竹及基隆。",
   "/",
 );
 
 const services = [
   {
-    title: "土木工程與排水改善",
-    text: "針對基地逕流、雨水滯留、邊坡排水與既有排水瓶頸，提供現場評估、施工配置與完工整理。",
-    href: "/detention-basin",
+    "title": "RC滯洪池與基地排水工程",
+    "text": "池體結構、雨水滯留、排水管線及相關土木設施。",
+    "href": "/detention-basin"
   },
   {
-    title: "防潮石膏磚隔間工程",
-    text: "適用住宅、商辦、廠辦與室內隔間，重視放樣、垂直度、接縫處理與收邊細節。",
-    href: "/gypsum",
+    "title": "景觀小土木工程施工",
+    "text": "配合營造廠、建設公司及設計團隊，施作建案景觀中的花台、戶外鋪面、基地整地、基礎及排水等土木工項。",
+    "href": "/services/landscape"
   },
   {
-    title: "基地整地與修繕",
-    text: "包含地坪整理、局部修補、施工動線安排與後續維護建議，讓工程成果更穩定耐用。",
-    href: "/detention-basin#site-work",
+    "title": "RC水溝與排水工程施工",
+    "text": "提供建案、工廠及既有基地排水改善的現況評估與施工合作，包含RC水溝、陰井、明溝及既有排水設施銜接。",
+    "href": "/services/drainage"
   },
+  {
+    "title": "水土保持工程與滯洪排水設施施工",
+    "text": "配合核定水保計畫及施工圖說，評估滯洪、排水、土方與相關土木設施的施工合作，服務北北桃竹等北部地區。",
+    "href": "/services/soil-water-conservation"
+  },
+  {
+    "title": "基地整地與土方工程施工",
+    "text": "評估建案、廠辦及景觀工程配合的開挖、整地、回填、土方調運與地坪復原需求，依圖說與現場條件安排施工。",
+    "href": "/services/earthwork"
+  },
+  {
+    "title": "特殊土木工程與工廠修繕評估",
+    "text": "針對工廠、廠辦與既有基地的排水、地坪、局部結構及重車通行等特殊需求，先確認現場條件與設計責任，再評估工程合作。",
+    "href": "/services/special-civil"
+  },
+  {
+    "title": "防潮石膏磚隔間工程",
+    "text": "住宅、商辦、廠辦及室內隔間施工，重視放樣、接縫與收邊。",
+    "href": "/gypsum"
+  }
 ];
 
 const process = [
@@ -167,6 +187,7 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="text-3xl font-bold">工程知識與估價指南</h2><p className="mt-4 leading-7 text-slate-700">了解工程發包前需要確認的圖說、施工界面及費用構成。</p><Link href="/guides" className="mt-5 inline-block font-semibold text-[#003b98] underline underline-offset-4">查看工程知識文章</Link></section>
         <ContactPanel title="有土木、排水或隔間工程需求嗎？" />
       </main>
 
