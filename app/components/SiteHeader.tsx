@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 const navigation = [
   { href: "/#services", label: "服務項目" },
   { href: "/cases", label: "工程案例" },
-  { href: "/detention-basin", label: "RC滯洪池" },
+  { href: "/detention-basin", label: "滯洪池" },
   { href: "/gypsum", label: "防潮石膏磚" },
   { href: "/guides", label: "工程知識" },
   { href: "/#contact", label: "聯絡諮詢" },

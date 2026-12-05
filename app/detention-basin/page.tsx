@@ -14,17 +14,17 @@ export const metadata: Metadata = pageMetadata(
 );
 
 const highlights = [
-  ["池體結構", "依圖說確認底板、池壁及頂板的鋼筋、模板與混凝土施工。"],
+  ["池體與工法", "依設計圖說確認池體形式、材料、基礎與施工方式。"],
   ["進出流配置", "核對進水、出水與溢流設施，並確認管線銜接位置與高程。"],
-  ["施工紀錄", "記錄開挖、配筋、模板、混凝土澆置與養護等工序。"],
+  ["施工紀錄", "記錄開挖、基礎、池體施作或設備安裝及查驗等工序。"],
   ["檢修維護", "依設計保留可檢查、可清淤及可維護的空間。"],
 ];
 
 const steps = [
-  "核對設計圖說、池體容量、結構及進出流配置",
+  "核對設計圖說、有效容量、池體形式及進出流配置",
   "現勘確認開挖、地下水、既有管線與施工動線",
-  "依圖說安排池體開挖、鋼筋、模板及預留管線施工",
-  "完成混凝土澆置、養護與各階段查驗紀錄",
+  "依選定材料與工法安排開挖、基礎、池體施作或設備安裝",
+  "確認進出流設施、接合與回填條件，配合各階段查驗",
   "確認進出流、檢修及清淤空間，整理並交付施工紀錄",
 ];
 
@@ -38,7 +38,7 @@ export default function DetentionBasinPage() {
           <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[0.9fr_1.1fr] md:items-center md:py-20">
             <div>
               <p className="mb-5 inline-flex rounded-full bg-blue-50 px-4 py-1 text-sm font-semibold text-[#003b98]">
-                池體結構・進出流配置・檢修維護
+                池體工法・進出流配置・檢修維護
               </p>
               <h1 className="mb-6 text-4xl font-bold leading-tight md:text-6xl">
                 {detentionBasinService.title}
@@ -77,7 +77,7 @@ export default function DetentionBasinPage() {
             <div className="mb-10 max-w-3xl">
               <p className="mb-2 font-semibold text-[#003b98]">工程重點</p>
               <h2 className="text-3xl font-bold md:text-4xl">
-                RC滯洪池施工的四個重點。
+                滯洪池施工的四個重點。
               </h2>
             </div>
             <div className="grid gap-5 md:grid-cols-4">
@@ -96,7 +96,7 @@ export default function DetentionBasinPage() {
             <h2 className="mb-5 text-3xl font-bold">配合工項與相關服務</h2>
             <p className="max-w-3xl text-lg leading-8 text-slate-700">池體工程若需搭配水溝、基地排水或土方，請依圖說一併提供工程範圍，方便確認施工界面。</p>
             <div className="mt-5 flex flex-col gap-3">
-              <Link href="/services/drainage" className="font-semibold text-[#003b98] underline underline-offset-4">RC水溝與基地排水工程</Link>
+              <Link href="/services/drainage" className="font-semibold text-[#003b98] underline underline-offset-4">水溝與基地排水工程</Link>
               <Link href="/services/earthwork" className="font-semibold text-[#003b98] underline underline-offset-4">基地整地與土方工程施工</Link>
               <Link href="/services/soil-water-conservation" className="font-semibold text-[#003b98] underline underline-offset-4">水土保持工程</Link>
             </div>
@@ -105,8 +105,8 @@ export default function DetentionBasinPage() {
 
         <section id="gallery" className="scroll-mt-16 bg-white py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className="mb-6 text-3xl font-bold md:text-4xl">RC滯洪池施工案例</h2>
-            <ProjectCards projects={projects.filter((project) => project.slug === "site-drainage")} />
+            <h2 className="mb-6 text-3xl font-bold md:text-4xl">滯洪池施工案例</h2>
+            <ProjectCards projects={projects.filter((project) => ["hsinchu-biomedical", "site-drainage"].includes(project.slug))} />
           </div>
         </section>
 
@@ -134,8 +134,8 @@ export default function DetentionBasinPage() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="text-3xl font-bold">RC滯洪池工程詢價常見問題</h2><div className="mt-5 space-y-4"><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">RC滯洪池工程如何估價？</h3><p className="mt-2 leading-7 text-slate-700">核對有效容量、結構圖、鋼筋模板混凝土、土方、地下水及進出流設施，再依施工條件估價。</p></div><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">RC與FRP可以直接互換嗎？</h3><p className="mt-2 leading-7 text-slate-700">應依核定圖說、有效容量、載重、抗浮、維護及設計條件評估，不可僅比較設備價格。</p></div></div><div className="mt-6 flex flex-col gap-3"><Link href="/guides/rc-frp-detention" className="font-semibold text-[#003b98] underline underline-offset-4">RC與FRP設施成本及選型比較</Link></div></section>
-        <ContactPanel title="需要評估RC滯洪池工程？" description="請提供工程位置、池體設計圖、數量表與預計工期，方便確認施工範圍及估價需求。" />
+        <section className="mx-auto max-w-6xl px-5 py-12"><h2 className="text-3xl font-bold">滯洪池工程詢價常見問題</h2><div className="mt-5 space-y-4"><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">滯洪池工程如何估價？</h3><p className="mt-2 leading-7 text-slate-700">核對有效容量、池體形式、材料規格、基礎、土方、地下水、進出流設施及檢修需求，再依選定工法與施工條件估價。</p></div><div className="rounded-md border border-[#d9e2f1] bg-white p-6"><h3 className="font-bold">RC與FRP可以直接互換嗎？</h3><p className="mt-2 leading-7 text-slate-700">應依核定圖說、有效容量、載重、抗浮、維護及設計條件評估，不可僅比較設備價格。</p></div></div><div className="mt-6 flex flex-col gap-3"><Link href="/guides/rc-frp-detention" className="font-semibold text-[#003b98] underline underline-offset-4">RC與FRP設施成本及選型比較</Link></div></section>
+        <ContactPanel title="需要評估滯洪池工程？" description="請提供工程位置、池體設計圖、數量表與預計工期，方便確認施工範圍及估價需求。" />
       </main>
 
     </div>
