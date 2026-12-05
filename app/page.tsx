@@ -13,6 +13,9 @@ export const metadata: Metadata = pageMetadata(
 );
 
 const services = [
+  { title: "景觀工程與小土木施工", text: "配合營造廠與設計團隊，承接景觀鋪面、花台、基礎及基地工程。", href: "/services/landscape" },
+  { title: "水溝與排水工程", text: "RC水溝、陰井、基地排水及既有排水設施改善。", href: "/services/drainage" },
+  { title: "水土保持與滯洪池施工", text: "依核定圖說配合施工，承接滯洪及水保相關土木設施。", href: "/services/soil-water-conservation" },
   {
     title: "土木工程與排水改善",
     text: "針對基地逕流、雨水滯留、邊坡排水與既有排水瓶頸，提供現場評估、施工配置與完工整理。",
