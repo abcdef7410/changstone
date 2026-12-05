@@ -4,6 +4,12 @@ export type Project = {
   location?: string;
   category: string;
   summary: string;
+  seo?: {
+    title: string;
+    description: string;
+    sections: { heading: string; text: string }[];
+    related: { href: string; label: string }[];
+  };
   photos?: { src: string; alt: string; caption?: string }[];
 };
 
@@ -14,6 +20,32 @@ export const projects: Project[] = [
     location: "新竹縣竹北市",
     category: "土木工程",
     summary: "常石承攬臺大新竹生醫園區分院第二期研究大樓的景觀小土木工程，施作滯洪池開挖、邊坡整形及北側明溝。",
+    seo: {
+      title: "竹北景觀小土木工程案例｜滯洪池開挖與排水明溝｜常石工程科技",
+      description: "新竹縣竹北市臺大生醫研究大樓景觀小土木施工案例，包含滯洪池開挖、邊坡整形、土方調運、北側明溝開挖、素混凝土墊層及鋼筋綁紮。常石工程科技提供北部地區工程詢價。",
+      sections: [
+        {
+          heading: "竹北景觀小土木工程：基地整地與排水設施",
+          text: "本案位於新竹縣竹北市，常石配合研究大樓景觀小土木工程，施作滯洪池開挖、邊坡整形及北側明溝。這類建築基地工程需要協調土方作業、工區動線與排水設施的施工順序。",
+        },
+        {
+          heading: "滯洪池開挖與土方施工",
+          text: "本案現場紀錄包括池區開挖、邊坡整形與土方調運。類似工程在估價前，建議確認開挖範圍、設計高程、土方回填及外運需求，以及施工機具可進出的空間。",
+        },
+        {
+          heading: "北側排水明溝施工",
+          text: "現場照片呈現明溝開挖、溝底素混凝土墊層整平及底板、溝壁鋼筋綁紮。明溝工程估價應依圖說確認斷面尺寸、高程、排水出口及與既有設施的銜接條件。",
+        },
+        {
+          heading: "新竹、桃園及北部地區工程合作",
+          text: "營造廠、建設公司或設計團隊如有景觀小土木、滯洪池、基地整地或排水水溝工程需求，可提供工程位置、圖說、預計工期與施工範圍，供常石評估施工及報價。實際工法及數量以個案圖說與現場條件為準。",
+        },
+      ],
+      related: [
+        { href: "/detention-basin", label: "土木工程、滯洪池與排水施工服務" },
+        { href: "/cases/site-drainage", label: "其他基地排水與土木施工案例" },
+      ],
+    },
     photos: [
       {
         src: "/images/cases/hsinchu-biomedical/basin-overview.webp",
