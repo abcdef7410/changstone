@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -28,8 +27,7 @@ export default function SiteHeader() {
     }}>
       <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-3 focus:text-[#003b98]">跳至主要內容</a>
       <div className="mx-auto flex min-h-18 max-w-6xl items-center justify-between gap-3 px-5 py-3">
-        <Link href="/" onClick={() => setOpen(false)} className="flex shrink-0 items-center gap-2 text-lg font-bold text-[#0b3f9f] md:text-xl">
-          <Image src="/images/brand/mark.png" alt="" width={36} height={36} className="rounded-lg" />
+        <Link href="/" onClick={() => setOpen(false)} className="shrink-0 text-lg font-bold text-[#0b3f9f] md:text-xl">
           常石工程科技
         </Link>
         <nav aria-label="主選單" className="hidden items-center gap-1 text-sm text-slate-700 md:flex lg:gap-3">

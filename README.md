@@ -24,9 +24,10 @@ main 分支經 GitHub 連接 Vercel，自動部署至既有的 changstone 專案
 - app/components/：共用導覽、手機選單、詢價區塊、頁尾和手機固定聯絡列。
 - app/sitemap.ts：由案例資料自動建立網站地圖，新增案例不需另維護網址清單。
 - app/gypsum/page.tsx：材料性能說明。聲學資料依 2026 年 7 月既有正式材料簡報，引用屏科大綠建材技術服務中心聲學實驗室 A-2604-02 報告，Rw(C;Ctr)=40(-1;-5) dB。數值限於對應試件，不等同每個現場的保證值。未公開客戶提案或原始附件。
-- scripts/generate-brand-assets.py：重建「常」字圖示、手機圖示及社群分享封面；需要 Pillow 與 Noto Sans CJK 字型。
 
 主要照片使用 Next.js Image，依螢幕寬度提供壓縮圖片；案例原圖連結仍保留。
+
+品牌識別：保留 2026-11-26 前的公司名稱文字及原始 favicon；未經公司確認，不新增或替換 Logo、分享圖或手機圖示。
 
 ## 分析與安全維護
 

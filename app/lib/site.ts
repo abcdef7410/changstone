@@ -23,13 +23,13 @@ export function pageMetadata(title: string, description: string, path: string): 
       title,
       description,
       url: path,
-      images: [{ url: "/images/brand/social-cover.png", width: 1200, height: 630, alt: "常石工程科技｜土木工程・排水改善・防潮石膏磚" }],
+
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/images/brand/social-cover.png"],
+
     },
   };
 }
@@ -41,7 +41,7 @@ export const organization = {
   name: site.legalName,
   alternateName: site.name,
   url: site.url,
-  logo: `${site.url}/images/brand/mark.png`,
+
   telephone: "+886-988-157-517",
   email: site.email,
   areaServed: "臺灣北部地區",
